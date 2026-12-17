@@ -138,7 +138,7 @@ The objective of DevLearn is to provide developers with a structured learning en
 
 **Anshu Kumar**
 
-- GitHub: [Your GitHub Profile](https://github.com/Ansh-Ks18)
+- GitHub: [GitHub Profile](https://github.com/Ansh-Ks18)
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
