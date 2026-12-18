@@ -4,24 +4,39 @@
 
 The application uses **Spring Boot** for backend development, **React.js** for the frontend and **MySQL** for data storage, with secure authentication and authorization using Spring Security and JWT.
 
----
-Sign Up Page
-<img width="930" height="431" alt="Screenshot 2026-12-17 200546" src="https://github.com/user-attachments/assets/64ebfede-5946-45d5-8d03-5e025a212f15" />
+## 📸 Application Screenshots
 
-Home Page
-<img width="944" height="425" alt="Screenshot 2026-12-17 200156" src="https://github.com/user-attachments/assets/d8837637-7c0f-40ad-baeb-80ba295cd322" />
+Explore the key features and user interface of the DevLearn platform.
 
-Course Page
-<img width="925" height="418" alt="Screenshot 2026-12-17 200226" src="https://github.com/user-attachments/assets/0ea33c00-fee7-4c97-a70e-ac14ad60057c" />
+### 1. Sign Up Page
+Create an account and get started with your learning journey.
 
-Learning Tracker Page
-<img width="937" height="431" alt="Screenshot 2026-12-17 200245" src="https://github.com/user-attachments/assets/4aa2567a-569e-477f-bd2c-667b9a87da28" />
+<img width="100%" alt="DevLearn Sign Up Page" src="https://github.com/user-attachments/assets/64ebfede-5946-45d5-8d03-5e025a212f15" />
 
-Quiz Page
-<img width="844" height="434" alt="Screenshot 2026-12-17 200440" src="https://github.com/user-attachments/assets/6d180aaf-5c07-40a2-a208-645baf195cdc" />
+### 2. Home Page
+A centralized dashboard to explore the learning platform and access available resources.
 
-Quiz History Page
-<img width="944" height="434" alt="Screenshot 2026-12-17 200514" src="https://github.com/user-attachments/assets/0bff88af-ca56-4b43-a824-df33db76fbd3" />
+<img width="100%" alt="DevLearn Home Page" src="https://github.com/user-attachments/assets/d8837637-7c0f-40ad-baeb-80ba295cd322" />
+
+### 3. Course Page
+Browse courses and access structured learning content.
+
+<img width="100%" alt="DevLearn Course Page" src="https://github.com/user-attachments/assets/0ea33c00-fee7-4c97-a70e-ac14ad60057c" />
+
+### 4. Learning Tracker
+Monitor learning progress and keep track of completed lessons.
+
+<img width="100%" alt="DevLearn Learning Tracker" src="https://github.com/user-attachments/assets/4aa2567a-569e-477f-bd2c-667b9a87da28" />
+
+### 5. Quiz Page
+Test your knowledge through interactive quizzes.
+
+<img width="100%" alt="DevLearn Quiz Page" src="https://github.com/user-attachments/assets/6d180aaf-5c07-40a2-a208-645baf195cdc" />
+
+### 6. Quiz History
+Review previous quiz attempts and track your assessment history.
+
+<img width="100%" alt="DevLearn Quiz History" src="https://github.com/user-attachments/assets/0bff88af-ca56-4b43-a824-df33db76fbd3" />
 
 
 ## ✨ Features
