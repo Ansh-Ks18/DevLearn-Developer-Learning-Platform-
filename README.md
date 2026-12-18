@@ -5,12 +5,23 @@
 The application uses **Spring Boot** for backend development, **React.js** for the frontend and **MySQL** for data storage, with secure authentication and authorization using Spring Security and JWT.
 
 ---
+Sign Up Page
 <img width="930" height="431" alt="Screenshot 2026-12-17 200546" src="https://github.com/user-attachments/assets/64ebfede-5946-45d5-8d03-5e025a212f15" />
-<img width="944" height="434" alt="Screenshot 2026-12-17 200514" src="https://github.com/user-attachments/assets/0bff88af-ca56-4b43-a824-df33db76fbd3" />
-<img width="844" height="434" alt="Screenshot 2026-12-17 200440" src="https://github.com/user-attachments/assets/6d180aaf-5c07-40a2-a208-645baf195cdc" />
-<img width="937" height="431" alt="Screenshot 2026-12-17 200245" src="https://github.com/user-attachments/assets/4aa2567a-569e-477f-bd2c-667b9a87da28" />
-<img width="925" height="418" alt="Screenshot 2026-12-17 200226" src="https://github.com/user-attachments/assets/0ea33c00-fee7-4c97-a70e-ac14ad60057c" />
+
+Home Page
 <img width="944" height="425" alt="Screenshot 2026-12-17 200156" src="https://github.com/user-attachments/assets/d8837637-7c0f-40ad-baeb-80ba295cd322" />
+
+Course Page
+<img width="925" height="418" alt="Screenshot 2026-12-17 200226" src="https://github.com/user-attachments/assets/0ea33c00-fee7-4c97-a70e-ac14ad60057c" />
+
+Learning Tracker Page
+<img width="937" height="431" alt="Screenshot 2026-12-17 200245" src="https://github.com/user-attachments/assets/4aa2567a-569e-477f-bd2c-667b9a87da28" />
+
+Quiz Page
+<img width="844" height="434" alt="Screenshot 2026-12-17 200440" src="https://github.com/user-attachments/assets/6d180aaf-5c07-40a2-a208-645baf195cdc" />
+
+Quiz History Page
+<img width="944" height="434" alt="Screenshot 2026-12-17 200514" src="https://github.com/user-attachments/assets/0bff88af-ca56-4b43-a824-df33db76fbd3" />
 
 
 ## ✨ Features
